@@ -1,13 +1,17 @@
+
 ############################################################
 # MASTER-ANTI-TELEMETRY-FINGERPRINTING-BLACKLIST – FRITZ
+# VERSION 2.0
+# UPDATE: 21.12.2026
 ############################################################
 
+############################
+# MICROSOFT / WINDOWS / OFFICE
+############################
 
-############################
-# MICROSOFT
-############################
 vortex.data.microsoft.com
 vortex-win.data.microsoft.com
+vortex-sandbox.data.microsoft.com
 telemetry.microsoft.com
 telecommand.telemetry.microsoft.com
 oca.telemetry.microsoft.com
@@ -18,14 +22,45 @@ browser.events.data.microsoft.com
 self.events.data.microsoft.com
 mobile.pipe.aria.microsoft.com
 feedback.microsoft.com
-
+settings-win.data.microsoft.com
+v10.events.data.microsoft.com
+v20.events.data.microsoft.com
+v10.vortex-win.data.microsoft.com
+v10c.events.data.microsoft.com
+v10c.vortex-win.data.microsoft.com
+eu-v10.events.data.microsoft.com
+eu-v20.events.data.microsoft.com
+watson.events.data.microsoft.com
+office.events.data.microsoft.com
+browser.pipe.aria.microsoft.com
+collector.azure.microsoft.com
+diagnostics.office.com
+telemetry.officeapps.live.com
+asimov-win.settings.data.microsoft.com
+choice.microsoft.com
+ads.msn.com
+adnexus.net
+adnxs.com
+bat.bing.com
+clarity.ms
+www.clarity.ms
+c.clarity.ms
+bingads.microsoft.com
 
 ############################
-# GOOGLE
+# GOOGLE / ANDROID / ADVERTISING
 ############################
+
 google-analytics.com
+www.google-analytics.com
 ssl.google-analytics.com
+analytics.google.com
+region1.google-analytics.com
+region1.analytics.google.com
+app-measurement.com
+www.app-measurement.com
 googletagmanager.com
+www.googletagmanager.com
 googletagservices.com
 googlesyndication.com
 doubleclick.net
@@ -35,11 +70,23 @@ pagead2.googlesyndication.com
 tpc.googlesyndication.com
 cm.g.doubleclick.net
 googleads.g.doubleclick.net
-
+stats.g.doubleclick.net
+securepubads.g.doubleclick.net
+ad.doubleclick.net
+fls.doubleclick.net
+firebase-settings.crashlytics.com
+crashlyticsreports-pa.googleapis.com
+firebaselogging-pa.googleapis.com
+firebaselogging.googleapis.com
+playlog.googleapis.com
+admob.com
+googleadservices.com
+www.googleadservices.com
 
 ############################
-# APPLE
+# APPLE / IOS / MACOS / TVOS
 ############################
+
 metrics.apple.com
 metrics.icloud.com
 analytics.apple.com
@@ -47,66 +94,95 @@ iad.apple.com
 ads.apple.com
 app-analytics.services.apple.com
 xp.apple.com
-
+metrics.mzstatic.com
+api-adservices.apple.com
+iadsdk.apple.com
+advertising.apple.com
+notes-analytics-events.apple.com
 
 ############################
-# META (FACEBOOK / INSTAGRAM)
+# META / FACEBOOK / INSTAGRAM
 ############################
 
-graph.facebook.com
 analytics.facebook.com
 ads.facebook.com
 an.facebook.com
 pixel.facebook.com
 connect.facebook.net
-staticxx.facebook.com
-external.xx.fbcdn.net
-external.fra5-1.fna.fbcdn.net
-mqtt.facebook.com
-edge-mqtt.facebook.com
-rupload.facebook.com
-upload.facebook.com
 ads-api.facebook.com
-business.facebook.com
 analytics-edge.facebook.com
+www.facebook.com/tr
 
 ############################
-# AMAZON / PRIME VIDEO / FIRETV
+# AMAZON / PRIME VIDEO / FIRE TV
 ############################
 
 amazon-adsystem.com
 aaxads.com
 aax-eu.amazon-adsystem.com
+aax-us.amazon-adsystem.com
+aax.amazon-adsystem.com
 fls-eu.amazon.com
+fls-na.amazon.com
+fls-fe.amazon.com
 telemetry.amazon.com
 analytics.amazonvideo.com
-avodmp.amazon.com
+device-metrics-us.amazon.com
+device-metrics-us-2.amazon.com
+device-metrics-eu.amazon.com
+device-metrics.amazon.com
+unagi-na.amazon.com
+unagi-eu.amazon.com
+unagi-fe.amazon.com
 
+############################
+# SAMSUNG / SMART TV / TIZEN
+############################
+
+samsungads.com
+ads.samsung.com
+ads.samsungads.com
+samsungacr.com
+log-config.samsungacr.com
+log-ingestion.samsungacr.com
+acr-eu.samsung.com
+acr-us.samsung.com
+config.samsungads.com
+analytics.samsungknox.com
+samsung-com.112.2o7.net
+samsung.demdex.net
+
+############################
+# LG SMART TV / WEBOS
+############################
+
+lgad.cjpowercast.com
+lgsmartad.com
+ad.lgsmartad.com
+ngfts.lge.com
+us.ad.lgsmartad.com
+eu.ad.lgsmartad.com
 
 ############################
 # NETFLIX
 ############################
-metrics.netflix.com
-sentry.io
-bam.nr-data.net
 
+metrics.netflix.com
 
 ############################
 # DISNEY+
 ############################
+
 metrics.bamgrid.com
 analytics.disneyplus.com
-conviva.com
-cws.conviva.com
-
 
 ############################
 # WAIPU.TV
 ############################
+
 analytics.waipu.tv
 tracking.waipu.tv
 metrics.waipu.tv
-
 
 ############################
 # PLEX
@@ -117,22 +193,260 @@ analytics.plex.tv
 telemetry.plex.tv
 
 ############################
-# SMART-HOME
+# ROKU
+############################
+
+ads.roku.com
+logs.roku.com
+scribe.logs.roku.com
+cooper.logs.roku.com
+liberty.logs.roku.com
+amarillo.logs.roku.com
+giga.logs.roku.com
+
+############################
+# XIAOMI / MIUI / HYPEROS
+############################
+
+metrics.iot.xiaomi.com
+tracking.miui.com
+tracking.intl.miui.com
+tracking.eu.miui.com
+data.mistat.xiaomi.com
+data.mistat.intl.xiaomi.com
+data.mistat.eu.xiaomi.com
+sdkconfig.ad.xiaomi.com
+sdkconfig.ad.intl.xiaomi.com
+ad.xiaomi.com
+ad.intl.xiaomi.com
+globalapi.ad.xiaomi.com
+api.ad.xiaomi.com
+
+############################
+# HUAWEI
+############################
+
+metrics.data.hicloud.com
+metrics1.data.hicloud.com
+metrics2.data.hicloud.com
+logservice.hicloud.com
+logservice1.hicloud.com
+logservice2.hicloud.com
+ads.huawei.com
+ads.cloud.huawei.com
+
+############################
+# SMART HOME / TUYA / TP-LINK
 ############################
 
 analytics.tuya.com
 log.tuyaeu.com
 log.tuyaus.com
 cloudmetrics.tplinkcloud.com
-metrics.iot.xiaomi.com
+n-devs.tplinkcloud.com
 
+############################
+# TIKTOK / BYTEDANCE
+############################
 
-############################################################
-# 16. RUSSISCHE TRACKING- / SPAM- / MALWARE-DOMAINS
-############################################################
+analytics.tiktok.com
+analytics.tiktokv.com
+ads.tiktok.com
+business-api.tiktok.com
+log.tiktokv.com
+log-va.tiktokv.com
+log-sg.tiktokv.com
+log.byteoversea.com
+log16-normal-c-useast1a.tiktokv.com
+mon.byteoversea.com
 
+############################
+# ADOBE / ANALYTICS
+############################
+
+demdex.net
+omtrdc.net
+2o7.net
+adobedtm.com
+everesttech.net
+everestads.net
+adobe.demdex.net
+
+############################
+# FINGERPRINTING / DEVICE TRACKING
+############################
+
+fingerprint.com
+fingerprintjs.com
+fpjs.io
+fptls.com
+api.fpjs.io
+cdn.fpjs.io
+deviceid.com
+deviceatlas.com
+iovation.com
+iesnare.com
+bluecava.com
+tapad.com
+drawbridge.com
+cross-device.com
+
+############################
+# SESSION RECORDING / HEATMAPS
+############################
+
+hotjar.com
+static.hotjar.com
+script.hotjar.com
+insights.hotjar.com
+fullstory.com
+rs.fullstory.com
+edge.fullstory.com
+mouseflow.com
+cdn.mouseflow.com
+luckyorange.com
+cdn.luckyorange.com
+smartlook.com
+web-sdk.smartlook.com
+contentsquare.net
+contentsquare.com
+crazyegg.com
+script.crazyegg.com
+inspectlet.com
+logrocket.com
+logrocket.io
+
+############################
+# ANALYTICS / USER TRACKING
+############################
+
+mixpanel.com
+api.mixpanel.com
+api-eu.mixpanel.com
+cdn.mxpnl.com
+amplitude.com
+api.amplitude.com
+api2.amplitude.com
+segment.io
+segment.com
+api.segment.io
+cdn.segment.com
+heapanalytics.com
+cdn.heapanalytics.com
+quantserve.com
+scorecardresearch.com
+chartbeat.com
+chartbeat.net
+parsely.com
+pixel.parsely.com
+mathtag.com
+branch.io
+adjust.com
+app.adjust.com
+appsflyer.com
+appsflyersdk.com
+kochava.com
+singular.net
+flurry.com
+analytics.yahoo.com
+gemius.pl
+gemius.com
+statcounter.com
+statcounter.net
+
+############################
+# AD NETWORKS / REAL TIME BIDDING
+############################
+
+criteo.com
+criteo.net
+taboola.com
+outbrain.com
+rubiconproject.com
+pubmatic.com
+openx.net
+openx.com
+casalemedia.com
+indexexchange.com
+bidswitch.net
+advertising.com
+adform.net
+adform.com
+smartadserver.com
+sharethrough.com
+33across.com
+triplelift.com
+yieldmo.com
+yieldlab.net
+teads.tv
+teads.com
+lijit.com
+sovrn.com
+contextweb.com
+spotxchange.com
+spotx.tv
+undertone.com
+media.net
+adcolony.com
+applovin.com
+unityads.unity3d.com
+inmobi.com
+ironsrc.com
+vungle.com
+chartboost.com
+startapp.com
+startappservice.com
+mintegral.com
+adnami.io
+adsrvr.org
+
+############################
+# DATA BROKERS / PROFILING
+############################
+
+liveramp.com
+rlcdn.com
+rapleaf.com
+acxiom.com
+exelator.com
+bluekai.com
+krxd.net
+lotame.com
+crwdcntrl.net
+eyeota.net
+neustar.biz
+agkn.com
+id5-sync.com
+id5.io
+uidapi.com
+intentiq.com
+zeotap.com
+audigent.com
+permutive.com
+pippio.com
+
+############################
+# RUSSIAN TRACKING SERVICES
+############################
+
+mc.yandex.ru
+metrika.yandex.ru
+an.yandex.ru
+ads.yandex.ru
+adfox.ru
+adfox.yandex.ru
+top.mail.ru
+counter.yadro.ru
+liveinternet.ru
+rambler.ru
+top100.rambler.ru
 2ip.ru
-alibaba-inc.com
+
+############################################################
+# OPTIONAL: RUSSLAND / GEOGRAFISCHE SPERRLISTE
+# Keine pauschale Einstufung als Malware!
+############################################################
+
 bk.ru
 biz.ru
 co.ru
@@ -147,7 +461,6 @@ irk.ru
 kazan.ru
 land.ru
 list.ru
-liveinternet.ru
 mail.ru
 mil.ru
 msk.ru
@@ -158,7 +471,6 @@ ok.ru
 org.ru
 perm.ru
 pp.ru
-rambler.ru
 samara.ru
 spb.ru
 tula.ru
@@ -170,4 +482,32 @@ vk.ru
 yandex.net
 yandex.ru
 
+############################################################
+# OPTIONAL: AGGRESSIVE TELEMETRY BLOCKING
+# Bei Bedarf einzeln aktivieren.
+# Kann Funktionen beeintraechtigen.
+############################################################
 
+# graph.facebook.com
+# staticxx.facebook.com
+# external.xx.fbcdn.net
+# external.fra5-1.fna.fbcdn.net
+# mqtt.facebook.com
+# edge-mqtt.facebook.com
+# rupload.facebook.com
+# upload.facebook.com
+# business.facebook.com
+# avodmp.amazon.com
+# sentry.io
+# bam.nr-data.net
+# conviva.com
+# cws.conviva.com
+# newrelic.com
+# nr-data.net
+# bugsnag.com
+# bugly.qq.com
+# alibaba-inc.com
+
+############################################################
+# END OF BLACKLIST
+############################################################
