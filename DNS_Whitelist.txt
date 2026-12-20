@@ -1,20 +1,57 @@
+
+############################################################
+# MASTER-WHITELIST – FRITZ
+# PI-HOLE + UNBOUND
+# VERSION 2.0 – 21.12.2026
+# EXACT ALLOWLIST – KEINE WILDCARDS
+############################################################
+
+############################
+# VPN / USENET / PRIVACY
+############################
+
 privado.io
 privadovpn.com
 eweka.nl
-zimaspace.com
-pr0gramm.com
+mullvad.net
+ivpn.net
+protonvpn.com
+proton.me
+protonmail.com
+tutanota.com
+tuta.com
+monoprivacy.io
+
+############################
+# DNS / DDNS / INFRASTRUCTURE
+############################
+
 ipv64.de
 ipv64.net
 dns64.de
+dnsforge.de
+digitale-gesellschaft.ch
+quad9.net
+root-servers.net
+internic.net
+
+############################
+# WAIPU.TV
+############################
+
 api.waipu.tv
 auth.waipu.tv
 cdn.waipu.tv
-ad.wpstr.tv
 waipu.tv
 waipu.tv.edgekey.net
 waipu.tv.edgesuite.net
 waipu.tv.cdn.tv1.eu
 tv1.eu
+
+############################
+# AMAZON / PRIME VIDEO / FIRE TV
+############################
+
 primevideo.com
 www.primevideo.com
 amazonvideo.com
@@ -23,7 +60,11 @@ aiv-cdn.net
 media-amazon.com
 ssl-images-amazon.com
 firetv-apps.amazon.com
-device-metrics-us.amazon.com
+
+############################
+# APPLE TV / STREAMING
+############################
+
 tv.apple.com
 itunes.apple.com
 play-edge.itunes.apple.com
@@ -31,43 +72,18 @@ hls.itunes.apple.com
 hls-amt.itunes.apple.com
 hls-svod.itunes.apple.com
 apple.com.akadns.net
-icloud-content.com
-dnsforge.de
-digitale-gesellschaft.ch
-quad9.net
-proton.me
-protonmail.com
-tutanota.com
-mega.nz
-nextcloud.com
-mullvad.net
-ivpn.net
-protonvpn.com
-signal.org
-threema.ch
-deb.debian.org
-security.debian.org
+
+############################
+# APPLE / ICLOUD / APP STORE
+############################
+
 apple.com
 icloud.com
+icloud-content.com
 ocsp.apple.com
+ocsp2.apple.com
 gdmf.apple.com
 captive.apple.com
-googleapis.com
-gvt1.com
-gvt2.com
-pool.ntp.org
-time.apple.com
-time.google.com
-time.cloudflare.com
-time.windows.com
-root-servers.net
-internic.net
-github.com
-raw.githubusercontent.com
-synology.com
-synologyupdate.com
-synologydownload.com
-detectportal.firefox.com
 gs.apple.com
 apps.apple.com
 appstoreconnect.apple.com
@@ -77,26 +93,172 @@ ckdatabasews.icloud.com
 courier.push.apple.com
 push.apple.com
 appleid.apple.com
+idmsa.apple.com
+mesu.apple.com
+swscan.apple.com
+swdownload.apple.com
+swcdn.apple.com
+swdist.apple.com
+appldnld.apple.com
+updates.cdn-apple.com
+
+############################
+# MICROSOFT / WINDOWS UPDATE
+############################
+
+windowsupdate.com
+update.microsoft.com
+download.windowsupdate.com
+download.microsoft.com
+windowsupdate.microsoft.com
+delivery.mp.microsoft.com
+dl.delivery.mp.microsoft.com
+fe3.delivery.mp.microsoft.com
+login.live.com
+login.microsoftonline.com
+activation.sls.microsoft.com
+
+############################
+# WINDOWS CONNECTIVITY CHECK
+############################
+
+msftconnecttest.com
+www.msftconnecttest.com
+ipv6.msftconnecttest.com
+dns.msftncsi.com
+www.msftncsi.com
+v4ncsi.msedge.net
+v6ncsi.msedge.net
+
+############################
+# GOOGLE INFRASTRUCTURE
+############################
+
+googleapis.com
+gvt1.com
+gvt2.com
+connectivitycheck.gstatic.com
+connectivitycheck.android.com
+clients3.google.com
+
+############################
+# NTP / TIME SYNCHRONIZATION
+############################
+
+pool.ntp.org
+0.pool.ntp.org
+1.pool.ntp.org
+2.pool.ntp.org
+3.pool.ntp.org
+time.apple.com
+time.google.com
+time.cloudflare.com
+time.windows.com
+time.nist.gov
+
+############################
+# DEBIAN / RASPBERRY PI
+############################
+
+deb.debian.org
+security.debian.org
+ftp.debian.org
+archive.debian.org
+archive.raspberrypi.com
+archive.raspberrypi.org
+raspbian.raspberrypi.org
+
+############################
+# GITHUB / DEVELOPMENT
+############################
+
+github.com
+api.github.com
+raw.githubusercontent.com
+objects.githubusercontent.com
+release-assets.githubusercontent.com
+codeload.github.com
+
+############################
+# UNRAID / NAS / DOCKER
+############################
+
+zimaspace.com
+synology.com
+synologyupdate.com
+synologydownload.com
+unraid.net
+connect.myunraid.net
+registry-1.docker.io
+auth.docker.io
+hub.docker.com
+ghcr.io
+lscr.io
+quay.io
+
+############################
+# CLOUD STORAGE
+############################
+
+mega.nz
+nextcloud.com
+
+############################
+# MESSENGER
+############################
+
+signal.org
+chat.signal.org
+storage.signal.org
+threema.ch
+
+############################
+# MOZILLA / FIREFOX
+############################
+
+detectportal.firefox.com
+aus5.mozilla.org
+download.mozilla.org
+addons.mozilla.org
+services.addons.mozilla.org
+
+############################
+# SMART HOME / TADO
+############################
+
 tado.com
 my.tado.com
 auth.tado.com
 app.tado.com
 dc.tado.com
+
+############################
+# SMART HOME / EVE
+############################
+
 api.evehome.com
+
+############################
+# SMART HOME / TUYA
+############################
+
 tuya.com
 eu.tuya.com
 api.tuyaeu.com
 smartlife.com
+
+############################
+# SMART HOME / TP-LINK
+############################
+
 tplinkcloud.com
 devs.tplinkcloud.com
 wap.tplinkcloud.com
 
-monoprivacy.io
-cdn.cookielaw.org
-registry.api.cnn.io
-api.msn.com
-turnip.cdn.turner.com
-live-media-aka.warnermediacdn.com
+############################
+# FACEBOOK / INSTAGRAM
+############################
+
 instagram.com
 instagram.de
 www.instagram.com
@@ -105,22 +267,38 @@ facebook.com
 facebook.de
 www.facebook.com
 www.facebook.de
+web.facebook.com
+graph.facebook.com
+
+############################
+# REDDIT / PR0GRAMM
+############################
+
+pr0gramm.com
 redditmedia.com
 reddit.com
 redd.it
 www.reddit.com
 www.redd.it
-msftconnecttest.com
-www.msftconnecttest.com
-ipv6.msftconnecttest.com
-dns.msftncsi.com
-www.msftncsi.com
-v4ncsi.msedge.net
-v6ncsi.msedge.net
-web.facebook.com
-graph.facebook.com
+i.redd.it
+v.redd.it
+preview.redd.it
+oauth.reddit.com
 
-# Plex Core
+############################
+# NEWS / MEDIA / MISC
+############################
+
+cdn.cookielaw.org
+registry.api.cnn.io
+api.msn.com
+turnip.cdn.turner.com
+live-media-aka.warnermediacdn.com
+
+############################
+# PLEX CORE
+############################
+
 plex.tv
 app.plex.tv
 v4.plex.tv
@@ -128,22 +306,42 @@ meta.plex.tv
 pubsub.plex.tv
 pubsub.plex.bz
 
-# NAT / SSL / Direct
-plex.direct
+############################
+# PLEX REMOTE ACCESS / SSL
+############################
 
-# Metadata / Artwork
+plex.direct
+relay.plex.tv
+
+############################
+# PLEX METADATA / ARTWORK
+############################
+
 metadata.provider.plex.tv
 metadata-static.plex.tv
 images.plex.tv
 resources-cdn.plexapp.com
 assets.plex.tv
 downloads.plex.tv
+discover.provider.plex.tv
+tvdb2.plex.tv
 
-# Analytics / Scrobbling
-analytics.plex.tv
-scrobbles.plex.tv
+############################
+# PLEX CDN / INFRASTRUCTURE
+############################
 
-# CDN / Infrastruktur
 clients.plex.tv
 status.plex.tv
-tvdb2.plex.tv
+
+############################################################
+# OPTIONAL – ONLY IF REQUIRED
+############################################################
+
+# ad.wpstr.tv
+# scrobbles.plex.tv
+# analytics.plex.tv
+# device-metrics-us.amazon.com
+
+############################################################
+# END OF WHITELIST
+############################################################
